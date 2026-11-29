@@ -43,7 +43,7 @@ Most apps are a web page and a server:
 ## Get help
 
 * Website: [rotur.dev](https://rotur.dev)
-* Chat with us in the official originChats server: [originchats.mistium.com](https://originchats.mistium.com?server=chats.mistium.com)
+* Chat with us in the official originChats server: [chats.mistium.com](https://originchats.com?server=chats.mistium.com)
 * Security problems: security@rotur.dev
 
 Rotur started on 29 June 2024 to connect TurboWarp and MistWarp based operating systems. It now also runs services such as originChats and the Rotur suite.
